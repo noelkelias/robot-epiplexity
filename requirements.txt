@@ -1,0 +1,5 @@
+torch
+numpy
+matplotlib
+h5py
+huggingface_hub
